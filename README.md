@@ -47,7 +47,7 @@ Templates are provided (MS Publisher 2016 & fillable Adobe Acrobat PDF formats) 
 | ALFA | [AOA-915-5ACM](PDFs/AOA-915-5ACM.pdf) | 5 | Omni | 177mm (L) x 21.5mm (W) | $4.97 | ✔️ Yes |
 | ZDTECH | [ZD-OA-915-7NM](PDFs/ZDTECH-ZD-OA-915-7NM.pdf) | 7 | Omni | 360mm (L) x 23mm (W) | $23.37 | ✔️ Yes |
 | Canadian Amazon Vendor | [B0BSXWY4G3](PDFs/B0BSXWY4G3.pdf) | 3 | Omni | 300mm (L) x 23mm (W) | $25 (CAN) | ✔️ Yes |
-| Canadian Amazon Vendor (YAGI) | [B0CLY5NPMQ](PDFs/B0CLY5NPMQ.pdf) | 7-9 | **Yagi** | 356mm (L) 94mm (W) | $29.90 (CAN) | ✔️ Yes |
+| Canadian Amazon Vendor (YAGI) | [B0CLY5NPMQ](PDFs/B0CLY5NPMQ.pdf) | 7-9 | **Yagi** | 356mm (L) x 94mm (W) | $29.90 (CAN) | ✔️ Yes |
 | Taoglas (Omni) | [OMB.915.B08F21](PDFs/Taoglas_Barracuda_OMB.915.B0_1475mm_8dbi.pdf) | 8 | Omni | 1474mm (L) | $233.68+tax (CAN) | 🤷‍♂️💸💸 |
 
 > [!WARNING] 
@@ -58,7 +58,7 @@ Templates are provided (MS Publisher 2016 & fillable Adobe Acrobat PDF formats) 
 | Brand | Model | Gain (dBi) | Antenna Dimensions | Price | Suggested For Use? (Y/N) |
 | --- | --- | --- | --- | --- | --- |
 | Laird | [TRA9020S3CBN](PDFs/TRA9020S3CBN.pdf) | 3 | 68.6mm (L) x 38.1mm (W) | $48.95 | ✔️ Yes |
-| Laird | [MA9-5N](PDFs/MA9-5N.pdf) | 5 | 06mm (L) x 20mm (W) | $17.15 | ✔️ Yes |
+| Laird | [MA9-5N](PDFs/MA9-5N.pdf) | 5 | 406mm (L) x 20mm (W) | $17.15 | ✔️ Yes |
 | Eifagur | [ALF1880](PDFs/Eifagur-ALF1880-B09MRGDTPZ.pdf) | 5.8 | 350mm (L) x 80mm (W) | $26.99 | ✔️ Yes |
 
 ## 868MHz Test Results Summary
@@ -79,7 +79,7 @@ Templates are provided (MS Publisher 2016 & fillable Adobe Acrobat PDF formats) 
 | McGill | [MM-ANT-NM-868-7.5DBI](PDFs/MM-ANT-NM-868-75DBI.pdf) | 7.5 | Omni | 1140mm (L) x 38mm (W) | $144.08 | ✔️ Yes |
 
 
-## 433 / 860 / 863 Mhz Test Results Summary
+## 433 / 860 / 863 MHz Test Results Summary
 
 No testing has been performed (or results submitted) for these frequency bands yet.
 
